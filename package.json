@@ -1,0 +1,15 @@
+{
+  "name": "[PROJECT_NAME]",
+  "version": "1.0.0",
+  "description": "[PROJECT_DESCRIPTION]",
+  "scripts": {
+    "build": "echo 'Static site - no build required'",
+    "start": "echo 'Static site - no start required'"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.50.0"
+  },
+  "keywords": ["website", "template", "static-site"],
+  "author": "[YOUR_NAME]",
+  "license": "MIT"
+}
